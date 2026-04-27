@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>The Talking button</title>
+		<style>
+		</style>
+	</head>
+	<body bgcolor="00ffff">
+		<h1 id="theSecret">Click the button for a hidden secret...</h1>
+		<button id="theTalkingButton">Click this for a secret...</button>
+		<script>
+			document.getElementById("theTalkingButton").onclick = function() {
+				document.getElementById("theSecret").textContent = "I... am Steve!";
+			};
+		</script>
+	</body>
+</html>
